@@ -85,6 +85,9 @@ Base.@kwdef struct Dyn
     fpink_n::Int = 7
     fpink_carry::Any = nothing          # a Vector{Any} (one entry per layer) holding the OU state: shared by every Ctx built from this Dyn,
                                         # so the 1/f process persists across estimates and evaluation (one process per device); nothing = fresh per Ctx
+    fsin::Float32 = 0f0                 # sinusoidal per-unit frequency wander (rad/time): δω_i(t) = fsin·sin(2π·fsin_f·t + φ_i), slow/README 'Filter analysis'
+    fsin_f::Float64 = 0.0               # its frequency, cycles per time unit
+    fsin_phase::Any = nothing           # nothing: one uniform phase φ_i per unit (drift_seed); a number: that phase for every unit (gates)
 end
 const IDEAL = Dyn()
 
@@ -117,7 +120,7 @@ is_exact(r::Reader) = r.σh == 0 && r.noise === nothing && _zero_off(r.off_in) &
                       r.phase === nothing && r.bits == 0 && r.hp_τ == 0 && r.stats === nothing
 is_ideal_dyn(d::Dyn) = d.ξ == 0 && d.σw == 0 && d.δω === nothing && d.trim === nothing && d.gain === nothing &&
                        !_has_iso(d) && d.readout_δ == 0 && d.readout_jitter == 0 && d.emit_c === nothing &&
-                       d.wdrift == 0 && d.gdrift == 0 && d.fdrift == 0 && d.fpink == 0
+                       d.wdrift == 0 && d.gdrift == 0 && d.fdrift == 0 && d.fpink == 0 && d.fsin == 0
 
 _lv(x, l) = x isa Real ? Float32(x) : Float32(x[l])
 _has_iso(d::Dyn) = d.iso isa Real ? d.iso != 0 : any(!=(0), d.iso)
@@ -150,6 +153,7 @@ struct Ctx{M, MC, V, Z}
     Wdir::Vector{Any}               # drift directions (or nothing)
     gdir::Vector{Any}
     fdir::Vector{Any}               # per-unit frequency-drift directions (or nothing)
+    fph::Vector{Any}                # per-unit phases of the fsin wander (or nothing)
     fou::Vector{Any}                # per layer: the fpink OU states (a vector of per-unit arrays), set at the first step
     clock::Base.RefValue{Int}       # steps taken since the estimate began
     dt::Float32
@@ -181,8 +185,13 @@ function Ctx(ps, x, cost, dyn::Dyn, dt::Real; to = identity)
         fr = Xoshiro(95_000 + dyn.drift_seed)
         fdir = Any[_dev(to, randn(fr, Float32, size(w, 1))) for w in W]
     end
+    fph = Any[nothing for _ in 1:n]
+    if dyn.fsin != 0
+        pr = Xoshiro(96_000 + dyn.drift_seed)
+        fph = Any[_dev(to, dyn.fsin_phase === nothing ? Float32.(2π .* rand(pr, size(w, 1))) : fill(Float32(dyn.fsin_phase), size(w, 1))) for w in W]
+    end
     d0 = Wc[1] * z0 .+ b[1]
-    return Ctx(W, Wc, Wt, b, z0, d0, cost, dyn, rot, gain, ec, Wdir, gdir, fdir, dyn.fpink_carry === nothing ? Any[nothing for _ in 1:n] : dyn.fpink_carry, Ref(0), dt, to)
+    return Ctx(W, Wc, Wt, b, z0, d0, cost, dyn, rot, gain, ec, Wdir, gdir, fdir, fph, dyn.fpink_carry === nothing ? Any[nothing for _ in 1:n] : dyn.fpink_carry, Ref(0), dt, to)
 end
 
 init_states(c::Ctx) = [fill!(similar(c.z0, size(w, 1), size(c.z0, 2)), zero(ComplexF32)) for w in c.W]
@@ -191,8 +200,12 @@ _randn(rng, A) = A isa Array ? randn(rng, eltype(A), size(A)) : randn!(similar(A
 elapsed(c::Ctx) = c.clock[] * c.dt
 "Time-varying detuning of layer l at this step (per-unit vector, rad/time), advancing the fpink state; nothing when off."
 function fwander!(c::Ctx, l, rng)
-    d = c.dyn; (d.fdrift == 0f0 && d.fpink == 0f0) && return nothing
+    d = c.dyn; (d.fdrift == 0f0 && d.fpink == 0f0 && d.fsin == 0f0) && return nothing
     w = d.fdrift == 0f0 ? nothing : (d.fdrift * Float32(elapsed(c))) .* c.fdir[l]
+    if d.fsin != 0f0
+        s = d.fsin .* sin.(Float32(2π * d.fsin_f * elapsed(c)) .+ c.fph[l])
+        w = w === nothing ? s : w .+ s
+    end
     if d.fpink != 0f0
         tmpl = real.(c.b[l])
         if c.fou[l] === nothing

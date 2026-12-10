@@ -1,0 +1,12 @@
+item,arm,model,seed,amp,lr,epoch,metric,value
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,0,steps_per_gradient,480.0
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,0,test_acc,0.1571
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,0,settled_frac,0.9705
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,1,test_acc,0.1321
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,1,settled_frac,0.9835
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,2,test_acc,0.1
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,2,settled_frac,0.9985
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,3,test_acc,0.1477
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,3,settled_frac,0.9695
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,3,nonfinite_gradients,0.0
+LIEP-NT,static_sq,fdrift_0.3+fpink_0.01+ftau_8+fn_5+fcarry,2,0.5921,0.0004231,3,gradients,702.0

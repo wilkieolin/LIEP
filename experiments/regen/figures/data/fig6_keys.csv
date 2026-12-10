@@ -12,6 +12,7 @@ FigBoundSlope,3.32
 FigBoundN,288
 FigBoundTrainedWp,0.076
 FigBoundTrainedN,72
+FigFidEdgeWp,0.17
 FigEdgeLo,0.5
 FigEdgeHi,1
 FigProbeRandom,0.862

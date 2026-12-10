@@ -1,0 +1,12 @@
+item,arm,model,seed,amp,lr,epoch,metric,value
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,0,steps_per_gradient,430.0
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,0,test_acc,0.1
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,0,settled_frac,1.0
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,1,test_acc,0.1979
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,1,settled_frac,0.9955
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,4,test_acc,0.173
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,4,settled_frac,0.996
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,8,test_acc,0.3027
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,8,settled_frac,0.9725
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,8,nonfinite_gradients,0.0
+LIEP-NT,centred,fpink_0.01+ftau_32+fn_4+fcarry,1,0.1,0.0004231,8,gradients,1872.0

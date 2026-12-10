@@ -3,9 +3,9 @@ IMAGE ?= liep
 # run as the calling user, so files written into the checkout stay theirs
 DOCKER_RUN = docker run --rm --user $$(id -u):$$(id -g) -e HOME=/tmp -v $(CURDIR):/opt/liep -w /opt/liep
 
-.PHONY: figures smoke image sif docker-figures docker-smoke
+.PHONY: figures smoke image sif docker-figures docker-smoke lean
 
-figures:            ## tier 1: summaries -> figure data -> Figs 6, 7 (CPU, minutes) and a comparison with the shipped tables
+figures:            ## tier 1: summaries -> figure data -> Figs 7-9 and the tables (CPU, minutes), compared with the shipped versions
 	scripts/figures.sh
 
 smoke:              ## tier 2: one cheap run per figure family (fig6a grid; one Fig 7 cell on GPU; the LR controls on CPU)
@@ -24,3 +24,6 @@ docker-figures:
 
 docker-smoke:
 	$(DOCKER_RUN) --gpus all $(IMAGE) make smoke
+
+lean:               ## build the Lean check of Supplementary Proof A (needs elan; downloads the Mathlib cache)
+	cd lean && lake exe cache get && lake build

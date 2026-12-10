@@ -68,15 +68,19 @@ FS_ANNOT = pt(7.0)
 FONT = "Liberation Sans, Arial, Helvetica, sans-serif"
 
 # ---------------------------------------------------------------- palette
+# Okabe-Ito (Okabe & Ito 2008), adopted 2026-12-06 for colour-vision deficiency (reviewer 2): the old purple
+# LIEP and blue centred EP were only dE ~11 apart under deuteranopia. Roles: HEBB = LIEP, HOLO = centred EP,
+# ANTIHOLO = square-wave EP, BP = backprop, BAD = damaged/failure.
 # Identical to the \definecolor block at sn-article.tex:64-70, so a figure and
 # the §2 TikZ diagrams cannot drift apart.
-HOLO = "rgb(30,110,190)"        # the estimator working
-ANTIHOLO = "rgb(200,80,30)"     # boundaries, accumulated update
-PROBE = "rgb(40,140,90)"        # the probe / global signal
-BASIN = "rgb(90,150,200)"
-BAD = "rgb(200,120,120)"        # failure
+HOLO = "rgb(0,114,178)"        # the estimator working
+ANTIHOLO = "rgb(213,94,0)"     # boundaries, accumulated update
+PROBE = "rgb(0,158,115)"        # the probe / global signal
+BASIN = "rgb(86,180,233)"
+BAD = "rgb(230,159,0)"        # failure
 GRAY = "rgb(110,110,110)"       # axes, de-emphasis
-HEBB = "rgb(120,60,160)"        # the local/Hebbian factor
+HEBB = "rgb(204,121,167)"
+BP = "rgb(0,0,0)"               # backprop baselines        # the local/Hebbian factor
 
 
 def rgba(c: str, a: float) -> str:

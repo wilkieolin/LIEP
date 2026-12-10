@@ -1,0 +1,32 @@
+item,arm,model,seed,metric,value
+LIEP-RDRIFT,none_0 lockin clean minus REGEN (|.| at most 0.03),prediction_1,median_3,holds,0.0053
+LIEP-RDRIFT,none_0 centred clean minus REGEN (|.| at most 0.03),prediction_1,median_3,holds,0.0116
+LIEP-RDRIFT,"none_0 static_sq minus lockin, clean (|.| at most 0.03)",prediction_1,median_3,holds,0.0
+LIEP-RDRIFT,gaussian_4.7 lockin clean minus REGEN (|.| at most 0.03),prediction_1,median_3,holds,-0.0004
+LIEP-RDRIFT,gaussian_4.7 centred clean minus REGEN (|.| at most 0.03),prediction_1,median_3,holds,0.0014
+LIEP-RDRIFT,"gaussian_4.7 static_sq minus lockin, clean (|.| at most 0.03)",prediction_1,median_3,holds,0.0021
+LIEP-RDRIFT,stuck_zero_0.9 lockin clean minus REGEN (|.| at most 0.03),prediction_1,median_3,holds,-0.0026
+LIEP-RDRIFT,stuck_zero_0.9 centred clean minus REGEN (|.| at most 0.03),prediction_1,median_3,holds,0.0034
+LIEP-RDRIFT,"stuck_zero_0.9 static_sq minus lockin, clean (|.| at most 0.03)",prediction_1,median_3,holds,-0.0019
+LIEP-RDRIFT,stuck_sat_0.3 lockin clean minus REGEN (|.| at most 0.03),prediction_1,median_3,holds,0.0005
+LIEP-RDRIFT,stuck_sat_0.3 centred clean minus REGEN (|.| at most 0.03),prediction_1,median_3,holds,0.0079
+LIEP-RDRIFT,"stuck_sat_0.3 static_sq minus lockin, clean (|.| at most 0.03)",prediction_1,median_3,holds,-0.0013
+LIEP-RDRIFT,gaussian_4.7 lockin combo minus clean (at least -0.03),prediction_2,median_3,fails,-0.1134
+LIEP-RDRIFT,gaussian_4.7 centred combo (at most 0.30),prediction_3,median_3,holds,0.1019
+LIEP-RDRIFT,gaussian_4.7 static_sq combo (at most 0.30),prediction_3,median_3,holds,0.1739
+LIEP-RDRIFT,"gaussian_4.7 lockin minus best other, combo (at least 0.40)",prediction_5,median_3,holds,0.5359
+LIEP-RDRIFT,stuck_zero_0.9 lockin combo minus clean (at least -0.03),prediction_2,median_3,holds,-0.0235
+LIEP-RDRIFT,stuck_zero_0.9 centred combo (at most 0.30),prediction_3,median_3,holds,0.2126
+LIEP-RDRIFT,stuck_zero_0.9 static_sq combo (at most 0.30),prediction_3,median_3,fails,0.7553
+LIEP-RDRIFT,"stuck_zero_0.9 lockin minus best other, combo (at least 0.40)",prediction_5,median_3,fails,0.045
+LIEP-RDRIFT,stuck_sat_0.3 lockin combo minus clean (at least -0.03),prediction_2,median_3,fails,-0.0567
+LIEP-RDRIFT,stuck_sat_0.3 centred combo (at most 0.30),prediction_3,median_3,holds,0.1135
+LIEP-RDRIFT,stuck_sat_0.3 static_sq combo (at most 0.30),prediction_3,median_3,fails,0.4643
+LIEP-RDRIFT,"stuck_sat_0.3 lockin minus best other, combo (at least 0.40)",prediction_5,median_3,fails,0.3108
+LIEP-RDRIFT,none_0 centred combo (at most 0.50),prediction_4,median_3,holds,0.1
+LIEP-RDRIFT,none_0 static_sq combo (at most 0.50),prediction_4,median_3,fails,0.7811
+LIEP-RDRIFT,none_0 lockin combo (at least 0.83),prediction_4,median_3,holds,0.8575
+LIEP-RDRIFT,largest stuck_drift over 36 masked runs (must be 0),prediction_6,median_3,holds,0.0
+LIEP-RDRIFT,node_hours (2.5-4.5),prediction_7,median_3,fails,1.6801
+LIEP-RDRIFT,longest run hours,prediction_cost,median_3,value,0.5584
+LIEP-RDRIFT,"nonfinite gradients, all runs",prediction_extra,median_3,value,0.0

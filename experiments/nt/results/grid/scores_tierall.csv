@@ -1,0 +1,58 @@
+item,arm,model,seed,metric,value
+LIEP-NT,tier1_node_hours (est 62),prediction_53,median_3,holds,67.4537
+LIEP-NT,tier1_longest_run_hours (est 10),prediction_53,median_3,value,9.9344
+LIEP-NT,tier2_node_hours (est 125),prediction_53,median_3,holds,140.5127
+LIEP-NT,xi0.045 lockin cost vs cleanC,prediction_54,median_3,holds,0.0031
+LIEP-NT,xi0.045 static_sq cost vs cleanC,prediction_54,median_3,holds,0.0091
+LIEP-NT,xi0.045 centred cost vs cleanC,prediction_54,median_3,holds,-0.002
+LIEP-NT,xi0.045 arm spread,prediction_54,median_3,fails,0.0153
+LIEP-NT,det0.3 lockin cost vs cleanC,prediction_54,median_3,fails,0.0168
+LIEP-NT,det0.3 static_sq cost vs cleanC,prediction_54,median_3,holds,0.0049
+LIEP-NT,det0.3 centred cost vs cleanC,prediction_54,median_3,holds,0.0077
+LIEP-NT,det0.3 arm spread,prediction_54,median_3,holds,0.0067
+LIEP-NT,gain0.01 lockin cost vs cleanC,prediction_54,median_3,holds,-0.0014
+LIEP-NT,gain0.01 static_sq cost vs cleanC,prediction_54,median_3,holds,-0.0076
+LIEP-NT,gain0.01 centred cost vs cleanC,prediction_54,median_3,holds,-0.0034
+LIEP-NT,gain0.01 arm spread,prediction_54,median_3,holds,0.0112
+LIEP-NT,white1e-3 lockin cost vs cleanC,prediction_54,median_3,holds,0.0012
+LIEP-NT,white1e-3 static_sq cost vs cleanC,prediction_54,median_3,holds,-0.0049
+LIEP-NT,white1e-3 centred cost vs cleanC,prediction_54,median_3,holds,-0.0028
+LIEP-NT,white1e-3 arm spread,prediction_54,median_3,holds,0.0092
+LIEP-NT,pink3e-4 lockin cost vs cleanC,prediction_54,median_3,holds,0.0006
+LIEP-NT,pink3e-4 static_sq cost vs cleanC,prediction_54,median_3,holds,-0.0045
+LIEP-NT,pink3e-4 centred cost vs cleanC,prediction_54,median_3,holds,-0.0032
+LIEP-NT,pink3e-4 arm spread,prediction_54,median_3,holds,0.0094
+LIEP-NT,offout1e-5 lockin cost vs cleanC,prediction_54,median_3,fails,0.0155
+LIEP-NT,offout1e-5 static_sq cost vs cleanC,prediction_54,median_3,holds,-0.0064
+LIEP-NT,offout1e-5 centred cost vs cleanC,prediction_54,median_3,holds,0.0026
+LIEP-NT,offout1e-5 arm spread,prediction_54,median_3,holds,0.0129
+LIEP-NT,det1T lockin minus cleanC,prediction_55,median_3,holds,0.0024
+LIEP-NT,det3T lockin minus cleanC,prediction_55,median_3,fails,-0.0105
+LIEP-NT,det0.3 lockin extra cost vs cleanC,prediction_55,median_3,holds,0.0168
+LIEP-NT,cmosU lockin extra cost vs cmosT,prediction_55,median_3,holds,0.0111
+LIEP-NT,det1T static_sq minus cleanC,prediction_55,median_3,holds,0.0025
+LIEP-NT,det3T static_sq minus cleanC,prediction_55,median_3,holds,0.0018
+LIEP-NT,det0.3 static_sq extra cost vs cleanC,prediction_55,median_3,holds,0.0049
+LIEP-NT,cmosU static_sq extra cost vs cmosT,prediction_55,median_3,holds,0.014
+LIEP-NT,det1T centred minus cleanC,prediction_55,median_3,holds,0.0057
+LIEP-NT,det3T centred minus cleanC,prediction_55,median_3,holds,-0.0023
+LIEP-NT,det0.3 centred extra cost vs cleanC,prediction_55,median_3,holds,0.0077
+LIEP-NT,cmosU centred extra cost vs cmosT,prediction_55,median_3,holds,0.0113
+LIEP-NT,xi0.141 lockin cost,prediction_56,median_3,holds,0.0191
+LIEP-NT,xi0.632 lockin (< 0.6),prediction_56,median_3,fails,0.7559
+LIEP-NT,stnoT lockin (< 0.5),prediction_56,median_3,holds,0.1008
+LIEP-NT,stnoTac lockin (< 0.5),prediction_56,median_3,holds,0.099
+LIEP-NT,xi0.141 static_sq cost,prediction_56,median_3,holds,0.0096
+LIEP-NT,xi0.632 static_sq (< 0.6),prediction_56,median_3,fails,0.7747
+LIEP-NT,stnoT static_sq (< 0.5),prediction_56,median_3,holds,0.1391
+LIEP-NT,stnoTac static_sq (< 0.5),prediction_56,median_3,holds,0.1683
+LIEP-NT,xi0.141 centred cost,prediction_56,median_3,holds,0.0109
+LIEP-NT,xi0.632 centred (< 0.6),prediction_56,median_3,fails,0.7458
+LIEP-NT,stnoT centred (< 0.5),prediction_56,median_3,holds,0.0998
+LIEP-NT,cmosT centred minus lockin,prediction_57,median_3,holds,0.0007
+LIEP-NT,cmosTac minus cmosT lockin,prediction_58,median_3,holds,-0.0015
+LIEP-NT,cmosTac minus cmosT static_sq,prediction_58,median_3,fails,-0.0153
+LIEP-NT,offout1e-4 tuned centred minus lockin,prediction_59,median_3,fails,0.0979
+LIEP-NT,offout1e-4 a0.03 centred minus lockin,prediction_59,median_3,holds,0.6803
+LIEP-NT,cmosT a0.03 centred minus lockin,prediction_60,median_3,fails,-0.0551
+LIEP-NT,cmosT a0.1 arm spread,prediction_60,median_3,fails,0.0476

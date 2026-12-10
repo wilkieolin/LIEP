@@ -1,0 +1,4 @@
+item,arm,model,seed,metric,value
+LIEP-GF,centred,train_ref,1,test_acc_2k_epoch0,0.0975
+LIEP-GF,centred,train_ref,1,test_acc_2k_epoch1,0.8315
+LIEP-GF,centred,train_ref,1,test_acc_2k_epoch2,0.856

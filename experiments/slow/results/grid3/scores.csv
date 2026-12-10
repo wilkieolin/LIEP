@@ -1,0 +1,19 @@
+item,arm,model,seed,metric,value
+LIEP-SLOW,setC centred minus static_sq,prediction_21,median_3,holds,-0.001
+LIEP-SLOW,setC centred minus static_sq_ac,prediction_21,median_3,holds,-0.0001
+LIEP-SLOW,setC static_sq acc (at least 0.80),prediction_21,median_3,holds,0.8394
+LIEP-SLOW,setC static_sq_ac acc (at least 0.80),prediction_21,median_3,holds,0.8385
+LIEP-SLOW,setC centred acc (at least 0.80),prediction_21,median_3,holds,0.8384
+LIEP-SLOW,setL static_sq minus centred,prediction_21,median_3,fails,0.5503
+LIEP-SLOW,setC static_sq minus static_sq_ac,prediction_21,median_3,holds,0.0009
+LIEP-SLOW,setL static_sq minus static_sq_ac,prediction_21,median_3,fails,0.17
+LIEP-SLOW,setC nearest arm minus lockin (at least 0.10),prediction_22,median_3,fails,0.0041
+LIEP-SLOW,setL nearest arm minus lockin (at least 0.10),prediction_22,median_3,fails,-0.1216
+LIEP-SLOW,setC lockin acc (at least 0.45),prediction_22,median_3,holds,0.8343
+LIEP-SLOW,setL lockin acc (at most 0.35),prediction_22,median_3,holds,0.2223
+LIEP-SLOW,setC lockin minus tuned (grid2 0.23),prediction_22,median_3,value,0.604
+LIEP-SLOW,centred setC minus setL (at least 0.04),prediction_23,median_3,holds,0.7377
+LIEP-SLOW,static_sq setL minus grid2 tuned,prediction_23,median_3,fails,-0.1155
+LIEP-SLOW,centred setC minus grid2 tuned (same pair),prediction_23,median_3,value,0.0027
+LIEP-SLOW,node_hours (2.2 within 25 %),prediction_24,median_3,holds,2.0476
+LIEP-SLOW,longest run hours,prediction_24,median_3,value,1.3549

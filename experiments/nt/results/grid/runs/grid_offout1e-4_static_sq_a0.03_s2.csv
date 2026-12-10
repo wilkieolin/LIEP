@@ -1,0 +1,12 @@
+item,arm,model,seed,amp,lr,epoch,metric,value
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,0,steps_per_gradient,1735.0
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,0,test_acc,0.1247
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,0,settled_frac,1.0
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,1,test_acc,0.8259
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,1,settled_frac,0.9995
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,4,test_acc,0.8409
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,4,settled_frac,0.998
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,8,test_acc,0.8549
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,8,settled_frac,1.0
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,8,nonfinite_gradients,0.0
+LIEP-NT,static_sq,offout_1e-4,2,0.03,0.0004541,8,gradients,1872.0

@@ -1,0 +1,12 @@
+item,arm,model,seed,amp,lr,epoch,metric,value
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,0,steps_per_gradient,608.0
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,0,test_acc,0.1
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,0,settled_frac,1.0
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,1,test_acc,0.6545
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,1,settled_frac,0.9785
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,4,test_acc,0.1013
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,4,settled_frac,0.9575
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,8,test_acc,0.1001
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,8,settled_frac,0.9085
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,8,nonfinite_gradients,0.0
+LIEP-NT,lockin,gdrift_1e-1,1,0.03,0.003281,8,gradients,1872.0

@@ -1,0 +1,12 @@
+item,arm,model,seed,amp,lr,epoch,metric,value
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,0,steps_per_gradient,836.0
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,0,val_acc,0.1158
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,0,settled_frac,0.9695
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,1,val_acc,0.8273
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,1,settled_frac,0.9945
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,4,val_acc,0.8565
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,4,settled_frac,0.996
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,8,val_acc,0.857
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,8,settled_frac,0.9965
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,8,nonfinite_gradients,0.0
+LIEP-NT,centred,detune_0.3+trim+xi_0.045+gain_0.01+white_1e-3+pink_3e-4+offout_1e-5,100,0.7769,0.0005755,8,gradients,1560.0

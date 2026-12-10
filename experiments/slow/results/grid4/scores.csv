@@ -1,0 +1,28 @@
+item,arm,model,seed,metric,value
+LIEP-SLOW,setC fdrift lockin (at least 0.75),prediction_25,median_3,holds,0.8529
+LIEP-SLOW,setC fdrift static_sq (at most 0.20),prediction_25,median_3,holds,0.104
+LIEP-SLOW,setC fdrift static_sq_ac (at most 0.20),prediction_25,median_3,fails,0.8297
+LIEP-SLOW,setC fdrift centred (at most 0.20),prediction_25,median_3,holds,0.1
+LIEP-SLOW,setL fdrift lockin (at least 0.75),prediction_25,median_3,holds,0.8362
+LIEP-SLOW,setL fdrift static_sq (at most 0.20),prediction_25,median_3,holds,0.0999
+LIEP-SLOW,setL fdrift static_sq_ac (at most 0.20),prediction_25,median_3,holds,0.1
+LIEP-SLOW,setL fdrift centred (at most 0.20),prediction_25,median_3,holds,0.1016
+LIEP-SLOW,setC gdrift lockin (at least 0.75),prediction_26,median_3,holds,0.8589
+LIEP-SLOW,setC gdrift static_sq_ac (at least 0.75),prediction_26,median_3,holds,0.8456
+LIEP-SLOW,setC gdrift centred (at most 0.40),prediction_26,median_3,holds,0.2696
+LIEP-SLOW,setL gdrift lockin (at least 0.75),prediction_26,median_3,holds,0.8387
+LIEP-SLOW,setL gdrift static_sq_ac (at least 0.75),prediction_26,median_3,holds,0.8186
+LIEP-SLOW,setL gdrift centred (at most 0.40),prediction_26,median_3,holds,0.1005
+LIEP-SLOW,setC gdrift static_sq (0.40-0.75),prediction_26,median_3,fails,0.8109
+LIEP-SLOW,setL gdrift static_sq,prediction_26,median_3,value,0.3751
+LIEP-SLOW,setC clean lockin (at least 0.82),prediction_27,median_3,holds,0.8591
+LIEP-SLOW,setC clean static_sq (at least 0.82),prediction_27,median_3,holds,0.8634
+LIEP-SLOW,setC clean static_sq_ac (at least 0.82),prediction_27,median_3,holds,0.8602
+LIEP-SLOW,setC clean centred (at least 0.82),prediction_27,median_3,holds,0.8549
+LIEP-SLOW,setL clean lockin (at least 0.80),prediction_27,median_3,holds,0.8592
+LIEP-SLOW,setL clean static_sq (at least 0.80),prediction_27,median_3,holds,0.8631
+LIEP-SLOW,setL clean static_sq_ac (at least 0.80),prediction_27,median_3,holds,0.8629
+LIEP-SLOW,setL clean centred (at least 0.75),prediction_27,median_3,holds,0.8636
+LIEP-SLOW,setC fdrift lockin minus tuned grid,prediction_28,median_3,holds,0.0167
+LIEP-SLOW,node_hours (estimate 2.8),prediction_cost,median_3,value,2.7641
+LIEP-SLOW,longest run hours,prediction_cost,median_3,value,0.7714

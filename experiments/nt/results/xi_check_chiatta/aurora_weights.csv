@@ -1,0 +1,5 @@
+weights,scored_on,draw,test_acc
+aurora_xi_weights_e1.jls,noiseless,1,0.1333
+aurora_xi_weights_e1.jls,xi_0.045,1,0.1331
+aurora_xi_weights_e1.jls,xi_0.045,2,0.133
+aurora_xi_weights_e1.jls,xi_0.045,3,0.1329

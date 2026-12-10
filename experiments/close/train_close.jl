@@ -12,7 +12,8 @@
 # of the projection: unit i of layer 2 keeps a running mean aᵢ ← (1−γ)aᵢ + γ⟨|W₂ᵢz₁ + b₂ᵢ|²⟩ of its own drive at the
 # settled free state (γ = CLOSE_GAMMA) and after each step rescales its row by (Aᵢ/aᵢ)^½, with Aᵢ = aᵢ at the start
 # (rows already at κ × init), then sets aᵢ ← Aᵢ; it never computes a weight norm. `init` = rows scaled to κ at the
-# start only, layer-2 step still scaled by κ, no control afterwards. CLOSE_OUT / CLOSE_ITEM redirect the output folder
+# start only, layer-2 step still scaled by κ, no control afterwards. CLOSE_SAVE=1 also writes the final weights
+# (<tag>.jls, LIEP-DCREAD). CLOSE_OUT / CLOSE_ITEM redirect the output folder
 # and item label.
 # Writes results/<split>/<tag>.csv (accuracy settled via ep_predict and feedforward, feedback ratio ρ, train acc and
 # hidden probe on test runs) + provenance.
@@ -159,6 +160,7 @@ end
 row!("collapsed", diverged || rows[findlast(r -> r.metric == AM, rows)].value < 0.5 ? 1 : 0; epoch = EPOCHS)
 row!("total_seconds", time() - t0)
 CSV.write(joinpath(R, SPLIT, "$TAG.csv"), DataFrame(rows))
+get(ENV, "CLOSE_SAVE", "") == "1" && serialize(joinpath(R, SPLIT, "$TAG.jls"), cpu_device()(psd))   # LIEP-DCREAD: keep the final weights
 write_provenance(joinpath(R, SPLIT, TAG); seeds = [SEED],
                  config = Dict("estimator" => string(est), "rule" => OPT, "lr" => LR, "kappa" => KAP, "norm" => NORM, "gamma" => GAMMA, "epochs" => EPOCHS, "split" => SPLIT,
                                "batch" => 256, "n_train" => length(ytr), "muon_bias_lr" => 1f-3,

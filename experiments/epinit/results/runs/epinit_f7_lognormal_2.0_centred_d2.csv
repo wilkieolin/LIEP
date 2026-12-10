@@ -1,0 +1,12 @@
+item,arm,model,seed,amp,lr,epoch,metric,value
+LIEP-NT,centred,clean,2,0.1,0.001,0,steps_per_gradient,400.0
+LIEP-NT,centred,clean,2,0.1,0.001,0,test_acc,0.1794
+LIEP-NT,centred,clean,2,0.1,0.001,0,settled_frac,0.997
+LIEP-NT,centred,clean,2,0.1,0.001,1,test_acc,0.7247
+LIEP-NT,centred,clean,2,0.1,0.001,1,settled_frac,0.9855
+LIEP-NT,centred,clean,2,0.1,0.001,2,test_acc,0.7544
+LIEP-NT,centred,clean,2,0.1,0.001,2,settled_frac,0.988
+LIEP-NT,centred,clean,2,0.1,0.001,3,test_acc,0.7524
+LIEP-NT,centred,clean,2,0.1,0.001,3,settled_frac,0.9865
+LIEP-NT,centred,clean,2,0.1,0.001,3,nonfinite_gradients,0.0
+LIEP-NT,centred,clean,2,0.1,0.001,3,gradients,351.0

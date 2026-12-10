@@ -1,0 +1,8 @@
+item,arm,model,seed,metric,value
+LIEP-RDRIFT,lockin,none_0,1,damaged_acc_nt,0.8611
+LIEP-RDRIFT,lockin,gaussian_4.7,1,damaged_acc_nt,0.1246
+LIEP-RDRIFT,lockin,stuck_zero_0.9,1,damaged_acc_nt,0.1460
+LIEP-RDRIFT,lockin,stuck_sat_0.3,2,damaged_acc_nt,0.2720
+LIEP-RDRIFT,lockin,stuck_sat_0.3,2,stuck_drift,0.0
+LIEP-RDRIFT,lockin,neutral,1,maxdiff_orig_vs_new,0.0025325357
+LIEP-RDRIFT,lockin,neutral,1,maxdiff_orig_vs_orig,0.0025379267

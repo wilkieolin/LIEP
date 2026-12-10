@@ -80,7 +80,7 @@ FAULTS = [
 ]
 # (data column, colour, label, line dash, ceiling macro or None)
 SERIES = [("lockin", L.HEBB, "lock-in EP", "solid", "Lockin"),
-          ("centred", L.HOLO, "centred EP", "solid", "Centred"),
+          ("centred", L.HOLO, "centered EP", "solid", "Centred"),
           ("bp", L.ANTIHOLO, "backprop", "solid", "Bp"),
           ("ro", L.PROBE, "readout only", "solid", "Ro"),
           ("imp", L.BAD, "damaged, before fine-tuning", "solid", None)]
@@ -135,6 +135,14 @@ for i, (key, letter, name, expr, xlab) in enumerate(FAULTS):
         stem(W0, 0.62, L.BAD, c); stem(0.0, 0.38, L.BAD, c)
     else:
         stem(W0, 0.62, L.BAD, c); stem(WMAX, 0.19, L.BAD, c); stem(-WMAX, 0.19, L.BAD, c)
+        # owner 2026-12-02: name the two stuck values and mark zero, so +-w_max reads as a magnitude about 0
+        fig.add_trace(go.Scatter(x=[0, 0], y=[-0.09, 0.09], mode="lines", line=dict(color="black", width=L.pt(0.6)),
+                                 hoverinfo="skip"), row=1, col=c)
+        fig.add_annotation(x=0, y=0.10, xref=ax("x", c), yref=ax("y", c), text="0", showarrow=False,
+                           yanchor="bottom", font=dict(size=L.pt(5.5), color=L.GRAY))
+        for sx, sl in ((-WMAX, "&#8722;w<sub>max</sub>"), (WMAX, "+w<sub>max</sub>")):
+            fig.add_annotation(x=sx, y=0.22, xref=ax("x", c), yref=ax("y", c), text=sl, showarrow=False,
+                               yanchor="bottom", font=dict(size=L.pt(5.5), color=L.BAD))
     fig.add_annotation(x=W0, y=1.06, xref=ax("x", c), yref=ax("y", c), text="w&#8320;",
                        showarrow=False, yanchor="bottom",
                        font=dict(size=L.pt(5.5), color=L.GRAY))
@@ -167,6 +175,22 @@ for i, (key, letter, name, expr, xlab) in enumerate(FAULTS):
             x=xs, y=r(col), mode="lines+markers",
             line=dict(color=colour, width=L.pt(1.0), dash=dash),
             marker=dict(size=L.pt(2.0), color=colour), hoverinfo="skip"), row=2, col=c)
+
+    if key == "gaussian":
+        # LIEP-KDMG stage 2 (owner 2026-12-01/02): lock-in at a 4x slower probe on the levels where it falls behind,
+        # draws 1-3 of the same fault masks; dashed, same colour, labelled in the panel (the legend row is full).
+        ds = L.dat("fig7_rec_gaussian_slow.dat"); xsl = XMAP[key](ds.sev.values)
+        fig.add_trace(go.Scatter(x=np.concatenate([xsl, xsl[::-1]]),
+                                 y=np.concatenate([ds.lockinhi / CEIL["lockin"], (ds.lockinlo / CEIL["lockin"])[::-1]]),
+                                 mode="lines", fill="toself", fillcolor=L.rgba(L.HEBB, 0.10), line=dict(width=0),
+                                 hoverinfo="skip"), row=2, col=c)
+        fig.add_trace(go.Scatter(x=xsl, y=ds.lockin / CEIL["lockin"], mode="lines+markers",
+                                 line=dict(color=L.HEBB, width=L.pt(1.0), dash="dash"),
+                                 marker=dict(size=L.pt(2.0), color=L.HEBB, symbol="circle-open"), hoverinfo="skip"), row=2, col=c)
+        fig.add_annotation(x=xs[0], y=YLO + 0.40 * (YHI - YLO), xref=ax("x", c + 4), yref=ax("y", c + 4),
+                           text=f"- - lock-in EP,<br>&#969;<sub>p</sub> = {M['FigSlowWp']}<br>(n = {M['FigSlowN']})",
+                           showarrow=False, align="left",
+                           xanchor="left", yanchor="middle", font=dict(size=L.pt(5.5), color=L.HEBB))
 
     for x, v in zip(xs, d["imp"] / CEIL["imp"]):
         if v < YLO:                                                   # the value where the floor leaves the panel, once

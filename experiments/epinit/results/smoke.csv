@@ -1,0 +1,13 @@
+item,arm,model,seed,metric,value
+LIEP-EPINIT,start,none_0.0,1,test_acc_e0,0.8567
+LIEP-EPINIT,centred,stuck_zero_0.9_d1,1,test_acc_e3,0.8246
+LIEP-EPINIT,centred,stuck_zero_0.9_d1,1,regen_acc_ep,0.8207
+LIEP-EPINIT,centred,stuck_zero_0.9_d1,1,diff,0.0039
+LIEP-EPINIT,centred,stuck_zero_0.9_d1,1,damaged_e0,0.153
+LIEP-EPINIT,centred,stuck_zero_0.9_d1,1,stuck_drift,0.0
+LIEP-EPINIT,lockin,stuck_zero_0.9_d1,1,test_acc_e3,0.8263
+LIEP-EPINIT,lockin,stuck_zero_0.9_d1,1,regen_acc_ep,0.8264
+LIEP-EPINIT,lockin,stuck_zero_0.9_d1,1,diff,-0.0001
+LIEP-EPINIT,lockin,stuck_zero_0.9_d1,1,damaged_e0,0.153
+LIEP-EPINIT,lockin,stuck_zero_0.9_d1,1,stuck_drift,0.0
+LIEP-EPINIT,damaged,stuck_zero_0.9_d1,1,regen_acc_ep,0.153

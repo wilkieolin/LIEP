@@ -1,0 +1,15 @@
+item,arm,model,seed,metric,value
+LIEP-SLOW,G1,knob_off_vs_old,1,max_abs,0.0
+LIEP-SLOW,G2,fdrift_vs_static,1,max_abs,0.0
+LIEP-SLOW,G4,fpink_fresh_state,1,max_abs_diff,1.3107683658599854
+LIEP-SLOW,G4,fdrift_clock0,1,max_abs,0.0
+LIEP-SLOW,G1,knob_off_vs_old,2,max_abs,0.0
+LIEP-SLOW,G2,fdrift_vs_static,2,max_abs,0.0
+LIEP-SLOW,G4,fpink_fresh_state,2,max_abs_diff,1.6444801092147827
+LIEP-SLOW,G4,fdrift_clock0,2,max_abs,0.0
+LIEP-SLOW,G1,knob_off_vs_old,3,max_abs,0.0
+LIEP-SLOW,G2,fdrift_vs_static,3,max_abs,0.0
+LIEP-SLOW,G4,fpink_fresh_state,3,max_abs_diff,1.2972242832183838
+LIEP-SLOW,G4,fdrift_clock0,3,max_abs,0.0
+LIEP-SLOW,G3,fpink_0.3,0,rms_over_v,0.9963068784628284
+LIEP-SLOW,G3,fpink_0.3,0,psd_slope,-1.077674035497713

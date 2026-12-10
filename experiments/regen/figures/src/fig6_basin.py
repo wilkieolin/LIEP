@@ -6,7 +6,7 @@ agree to within FigEpsSpreadIn up to omega_p 0.2 in a noiseless simulation; the 
 and integrator-step diagnostics, becomes the main result; (c) gains the LIEP-BASE linear controls.
 
 (a) layer-1 gradient fidelity against omega_p: the untrained grid network at eps 0.03 (quartile band) and 0.003;
-    kappa and cos 0.9 marked (no trained-network curve: owner, 2026-11-13).
+    kappa (median dotted, range over draws shaded) and cos 0.9 marked (no trained-network curve: owner, 2026-11-13).
 (b) training from scratch at the probe points (corrected lock-in, eps 0.03): final accuracy (top) and the hidden
     layer's gain under a linear probe over its random start (bottom); the training edge shaded.
 (c) four networks from scratch, each at its rule (owner, 2026-11-16; LIEP-6C): the backprop networks with Muon
@@ -40,6 +40,7 @@ base = L.dat("fig6_base.dat")
 lg = np.log10
 
 KAPPA = float(M["FigKappa"])
+KAPPA_LO, KAPPA_HI = float(M["FigKappaLo"]), float(M["FigKappaHi"])   # range over the FigKappaN draws (R3.5)
 ELO, EHI = float(M["FigEdgeLo"]), float(M["FigEdgeHi"])
 
 # ------------------------------------------------------------ layout budget
@@ -64,6 +65,8 @@ FS = L.pt(5.5)
 fig.add_hline(y=0.9, line=dict(color=L.GRAY, width=L.pt(0.5), dash="dash"), layer="below",
               row=1, col=1, exclude_empty_subplots=False)
 fig.add_hline(y=0.0, line=dict(color=L.GRAY, width=L.pt(0.4)), layer="below", row=1, col=1, exclude_empty_subplots=False)
+fig.add_vrect(x0=lg(KAPPA_LO), x1=lg(KAPPA_HI), fillcolor=L.rgba(L.GRAY, 0.12), line_width=0, layer="below",
+              row=1, col=1, exclude_empty_subplots=False)   # kappa range over draws (reviewer 3, point 5)
 fig.add_vline(x=lg(KAPPA), line=dict(color=L.GRAY, width=L.pt(0.5), dash="dot"), layer="below",
               row=1, col=1, exclude_empty_subplots=False)
 fig.add_annotation(x=lg(KAPPA), y=-0.95, xref="x", yref="y", text="&#954;", showarrow=False,
@@ -71,7 +74,7 @@ fig.add_annotation(x=lg(KAPPA), y=-0.95, xref="x", yref="y", text="&#954;", show
 fig.add_annotation(x=lg(2.9), y=0.9, xref="x", yref="y", text="cos 0.9", showarrow=False,
                    xanchor="right", yanchor="bottom", font=dict(size=FS, color=L.GRAY))
 
-CURVES = [("syn_e0.03", L.HOLO, "solid", 1.1, True, "&#949; 0.03"),
+CURVES = [("syn_e0.03", L.HEBB, "solid", 1.1, True, "&#949; 0.03"),
           ("syn_e0.003", L.PROBE, "dash", 0.9, False, "&#949; 0.003")]
 for tag, colour, dash, w, band, _ in CURVES:
     c = fid[fid.curve == tag].sort_values("omega_p")
@@ -100,24 +103,26 @@ line = pts[(pts.kind == "corrected") & (pts.eps == 0.03) & (pts.open == 0)].sort
 for yrow, col, lo, hi, xa, ya in ((2, "acc", "acclo", "acchi", "x3", "y3"), (3, "gain", "gainlo", "gainhi", "x5", "y5")):
     fig.add_trace(go.Scatter(
         x=lg(line.omega_p), y=line[col], mode="lines+markers",
-        line=dict(color=L.HOLO, width=L.pt(0.9)),
+        line=dict(color=L.HEBB, width=L.pt(0.9)),
         error_y=dict(type="data", symmetric=False, array=line[hi] - line[col], arrayminus=line[col] - line[lo],
-                     thickness=L.pt(0.6), width=0, color=L.HOLO),
-        marker=dict(size=L.pt(4.2), color=L.HOLO, line=dict(color=L.HOLO, width=L.pt(0.8))),
+                     thickness=L.pt(0.6), width=0, color=L.HEBB),
+        marker=dict(size=L.pt(4.2), color=L.HEBB, line=dict(color=L.HEBB, width=L.pt(0.8))),
         hoverinfo="skip"), row=yrow, col=1)
     if yrow == 2:
-        for _, p in line.iterrows():
-            fig.add_annotation(x=lg(p.omega_p), y=p[col], xref=xa, yref=ya, text=p.label, showarrow=False,
+        # Letters run in plot order (owner 2026-12-04): the data's E is the ε 0.003 run, not drawn here, so the
+        # data's F-I print as E-H; A-D (point B included, which the paper cites) keep their letters.
+        for k, (_, p) in enumerate(line.iterrows()):
+            fig.add_annotation(x=lg(p.omega_p), y=p[col], xref=xa, yref=ya, text="ABCDEFGHI"[k], showarrow=False,
                                xanchor="left", xshift=L.pt(3.0), yanchor="bottom", yshift=L.pt(0.5),
-                               font=dict(size=FS, color=L.HOLO))
+                               font=dict(size=FS, color=L.HEBB))
 fig.add_annotation(x=lg(np.sqrt(ELO * EHI)), y=0.40, xref="x3", yref="y3", text="hidden<br>layer stops<br>learning",
                    showarrow=False, xanchor="center", yanchor="bottom", font=dict(size=FS, color=L.BAD))
 fig.add_annotation(x=lg(0.0045), y=-0.003, xref="x5", yref="y5", text=f"random start ({M['FigProbeRandom']})",
                    showarrow=False, xanchor="left", yanchor="top", font=dict(size=FS, color=L.GRAY))
 
 # ------------------------------- (c) from scratch, with the linear controls
-CMP_ARMS = [("relu", "ReLU<br>MLP", L.GRAY, False), ("phasor_bp", "phasor<br>BP", L.HOLO, True),
-            ("lockin", "lock-in<br>EP", L.ANTIHOLO, True), ("centred", "centred<br>EP", L.HEBB, True)]
+CMP_ARMS = [("relu", "ReLU<br>MLP", L.GRAY, False), ("phasor_bp", "phasor<br>BP", L.BP, True),
+            ("lockin", "LIEP", L.HEBB, True), ("centred", "centered<br>EP", L.HOLO, True)]   # roles as Figs 8-9 (2026-12-06)
 XC = [-0.6, 3.75]
 for model, txt, dash in (("pixels", f"LR, pixels {M['FigLRPixels']}", "dot"),
                          ("phase", f"LR, phase-encoded<br>input {M['FigLRPhase']}", "dash")):
@@ -136,8 +141,8 @@ for k, (arm, _lab, colour, probe) in enumerate(CMP_ARMS):
         x=xc + JIT.uniform(-0.13, 0.13, len(v)), y=v, mode="markers",
         marker=dict(size=L.pt(1.9), color=L.rgba(colour, 0.75), line=dict(width=0)),
         hoverinfo="skip"), row=1, col=2)
-    m, sd = v.mean(), v.std(ddof=1)
-    fig.add_shape(type="rect", x0=xc - 0.24, x1=xc + 0.24, y0=m - sd, y1=m + sd, line=dict(width=0),
+    m, lo, hi = float(np.median(v)), v.min(), v.max()   # median and min-max, as Tables 3 and 5 (owner 2026-12-09)
+    fig.add_shape(type="rect", x0=xc - 0.24, x1=xc + 0.24, y0=lo, y1=hi, line=dict(width=0),
                   fillcolor=L.rgba(colour, 0.14), layer="below", row=1, col=2)
     fig.add_shape(type="line", x0=xc - 0.24, x1=xc + 0.24, y0=m, y1=m,
                   line=dict(color=colour, width=L.pt(1.3)), row=1, col=2)
@@ -161,7 +166,7 @@ for xg, txt in ((0.5, "backprop, Muon"), (2.5, "EP, local rule")):
 KEY_Y0 = D_ACC[0] - 2.0 * PT
 fig.add_annotation(x=RIGHT[0], y=KEY_Y0, xref="paper", yref="paper", align="left", showarrow=False,
                    xanchor="left", yanchor="top", font=dict(size=FS, color=L.GRAY),
-                   text="dots: runs; bar: mean &#177; 1 s.d.<br>"
+                   text="dots: runs; bar: median; box: min&#8211;max<br>"
                         "&#9671;: linear probe on the trained<br>hidden layer (min&#8211;max, " + M["FigCN"] + " seeds)<br>"
                         "lines: logistic regression (LR)<br>on the network's input")
 

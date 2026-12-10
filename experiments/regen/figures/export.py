@@ -144,6 +144,12 @@ for model, ekey, tag in (("synthetic", 0.03, "syn_e0.03"), ("synthetic", 0.003, 
     for o in OM:
         v = cells[(model, g3(ekey), g3(o))]
         fid.append(dict(curve=tag, omega_p=o, med=st.median(v), q25=qtile(v, 0.25), q75=qtile(v, 0.75), n=len(v)))
+# Where (a)'s ε 0.03 median curve crosses cos 0.9 (log-linear between grid points): the edge a reader reads off the
+# figure, quoted in Table 1 (owner 2026-12-04). FigBoundWp (logistic fit of the failure fraction) undershoots its own
+# raw rates (37.5 % below 0.9 at ω_p 0.1) and stays for the FINDINGS record only.
+_m = [r for r in fid if r["curve"] == "syn_e0.03"]
+FID_EDGE = next(10 ** (math.log10(a["omega_p"]) + (a["med"] - 0.9) / (a["med"] - b["med"]) * math.log10(b["omega_p"] / a["omega_p"]))
+                for a, b in zip(_m, _m[1:]) if a["med"] >= 0.9 > b["med"])
 write("fig6_fid.dat", ["curve", "omega_p", "med", "q25", "q75", "n"], fid,
       "regen/results/grid_ext.csv, arm corrected, layer-1 cosine against the exact gradient",
       "syn = untrained grid network, synthetic inputs; e = probe amplitude; 8 draws each; median and quartiles")
@@ -241,7 +247,7 @@ M6 = dict(FigKappa=f3(st.median(kap["synthetic"])), FigKappaLo=f3(min(kap["synth
           FigKappaTrained=f3(st.median(kap["real_trained"])), FigKappaRealInit=f3(st.median(kap["real_init"])),
           FigBoundWp=f3(at_p(a, b, 0.5)), FigBoundWpLo=f3(at_p(a, b, 0.1)), FigBoundWpHi=f3(at_p(a, b, 0.9)), FigBoundSlope=f"{-b:.2f}" if b < 0 else f"{b:.2f}", FigBoundN=len(xs),
           FigBoundTrainedWp=f3(at_p(at, bt, 0.5)), FigBoundTrainedN=len(tr),
-          FigEdgeLo=f"{edge_lo:g}", FigEdgeHi=f"{edge_hi['omega_p']:g}", FigProbeRandom=f3(RAND),
+          FigFidEdgeWp=f"{FID_EDGE:.2f}", FigEdgeLo=f"{edge_lo:g}", FigEdgeHi=f"{edge_hi['omega_p']:g}", FigProbeRandom=f3(RAND),
           **{f"FigCmpMean{k.capitalize().replace('_', '')}": f3(st.mean(v)) for k, v in arms.items()},
           **{f"FigCmpN{k.capitalize().replace('_', '')}": len(v) for k, v in arms.items()},
           FigEpsSpreadIn=f3(eps_spread_in), FigEpsSpreadOut=f"{eps_spread_out:.2f}",
@@ -281,6 +287,19 @@ M7["FigCeilN"] = int(rcell("none_0.0", "lockin", "n"))
 GTOP = max((r["cell"] for r in RS if r["cell"].startswith("gaussian_")), key=lambda c: float(c.split("_")[1]))
 M7.update(FigGTop=f"{float(GTOP.split('_')[1]):g}", FigGTopLockin=f"{rcell(GTOP, 'lockin', 'median'):.3f}",
           FigGTopCentred=f"{rcell(GTOP, 'centred', 'median'):.3f}", FigGTopBp=f"{rcell(GTOP, 'bp', 'median'):.3f}")
+# LIEP-KDMG stage 2 (owner, 2026-12-01): lock-in at a 4x slower probe (omega_p 0.005) on draws 1-3 of the Gaussian levels
+# where Fig 7(a)'s lock-in falls behind; drawn dashed on panel (a). Read from kdmg/results/stage2_summary.csv.
+KS = rd(os.path.join(R, "..", "..", "kdmg", "results", "stage2_summary.csv"))
+def kcell(model, stat):
+    m = [r for r in KS if r["model"] == model and r["arm"] == "lockin_w0.005" and r["metric"] == "acc_ep" and r["stat"] == stat]
+    assert len(m) == 1, (model, stat); return float(m[0]["value"])
+slow = [dict(sev=float(lv), n=int(kcell(f"gaussian_{lv}", "n")), lockin=kcell(f"gaussian_{lv}", "median"),
+             lockinlo=kcell(f"gaussian_{lv}", "min"), lockinhi=kcell(f"gaussian_{lv}", "max"))
+        for lv in sorted({r["model"][len("gaussian_"):] for r in KS if r["model"].startswith("gaussian_")}, key=float)]
+write("fig7_rec_gaussian_slow.dat", ["sev", "n", "lockin", "lockinlo", "lockinhi"], slow,
+      "kdmg/results/stage2_summary.csv (LIEP-KDMG stage 2: lock-in at omega_p 0.005, draws 1-3, same fault masks and fine-tune as stage 4d)",
+      "median, min and max over damage draws")
+M7.update(FigSlowWp="0.005", FigSlowN=slow[0]["n"], FigSlowTopLockin=f"{slow[-1]['lockin']:.3f}")
 macros("fig7_macros.tex", M7)
 print("fig6:", {k: M6[k] for k in ("FigKappa", "FigBoundWp", "FigBoundWpLo", "FigBoundWpHi", "FigBoundTrainedWp", "FigEdgeLo", "FigEdgeHi", "FigProbeRandom")})
 print("fig7:", M7)

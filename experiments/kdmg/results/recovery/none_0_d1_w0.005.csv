@@ -1,0 +1,5 @@
+item,arm,model,seed,metric,value
+LIEP-KDMG,clean,none_0.0,1,acc_ep,0.8606
+LIEP-KDMG,damaged,none_0.0,1,acc_ep,0.8606
+LIEP-KDMG,lockin_w0.005,none_0.0,1,acc_ep,0.8615
+LIEP-KDMG,lockin_w0.005,none_0.0,1,seconds,1195.2892019748688

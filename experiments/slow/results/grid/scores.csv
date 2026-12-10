@@ -1,0 +1,81 @@
+item,arm,model,seed,metric,value
+LIEP-SLOW,clean tuned arm spread,prediction_1,median_3,holds,0.0089
+LIEP-SLOW,clean lockin a0.03 below tuned,prediction_1,median_3,fails,0.0238
+LIEP-SLOW,clean lockin a0.1 below tuned,prediction_1,median_3,holds,0.0086
+LIEP-SLOW,clean static_sq a0.03 below tuned,prediction_1,median_3,fails,0.0218
+LIEP-SLOW,clean static_sq a0.1 below tuned,prediction_1,median_3,holds,0.0117
+LIEP-SLOW,clean static_sq_ac a0.03 below tuned,prediction_1,median_3,holds,0.0167
+LIEP-SLOW,clean static_sq_ac a0.1 below tuned,prediction_1,median_3,holds,0.0088
+LIEP-SLOW,clean centred a0.03 below tuned,prediction_1,median_3,holds,-0.0035
+LIEP-SLOW,clean centred a0.1 below tuned,prediction_1,median_3,holds,-0.0011
+LIEP-SLOW,gdrift lockin loss a0.03,prediction_2,median_3,fails,0.7353
+LIEP-SLOW,gdrift lockin loss a0.1,prediction_2,median_3,fails,0.0629
+LIEP-SLOW,gdrift lockin loss atuned,prediction_2,median_3,fails,0.0205
+LIEP-SLOW,gdrift centred loss a0.03,prediction_2,median_3,holds,0.7584
+LIEP-SLOW,gdrift centred loss a0.1,prediction_2,median_3,holds,0.756
+LIEP-SLOW,gdrift centred loss tuned,prediction_2,median_3,fails,0.5853
+LIEP-SLOW,gdrift static_sq loss between lockin and centred a0.03,prediction_2,median_3,holds,0.742
+LIEP-SLOW,gdrift static_sq_ac minus lockin a0.03,prediction_2,median_3,holds,0.0055
+LIEP-SLOW,gdrift static_sq loss between lockin and centred a0.1,prediction_2,median_3,holds,0.7491
+LIEP-SLOW,gdrift static_sq_ac minus lockin a0.1,prediction_2,median_3,fails,-0.0884
+LIEP-SLOW,gdrift static_sq loss between lockin and centred atuned,prediction_2,median_3,holds,0.2502
+LIEP-SLOW,gdrift static_sq_ac minus lockin atuned,prediction_2,median_3,fails,-0.0133
+LIEP-SLOW,wdrift_1e-2 lockin loss a0.03,prediction_3,median_3,holds,0.0002
+LIEP-SLOW,wdrift_1e-2 lockin loss a0.1,prediction_3,median_3,holds,0.0034
+LIEP-SLOW,wdrift_1e-2 lockin loss atuned,prediction_3,median_3,holds,-0.0039
+LIEP-SLOW,wdrift_1e-2 centred loss a0.03,prediction_3,median_3,holds,0.0138
+LIEP-SLOW,wdrift_1e-2 centred loss tuned,prediction_3,median_3,holds,-0.0021
+LIEP-SLOW,wdrift_1e-3 lockin loss a0.03,prediction_3,median_3,holds,-0.0021
+LIEP-SLOW,wdrift_1e-3 lockin loss a0.1,prediction_3,median_3,holds,-0.0025
+LIEP-SLOW,wdrift_1e-3 lockin loss atuned,prediction_3,median_3,holds,-0.0058
+LIEP-SLOW,wdrift_1e-3 static_sq loss a0.03,prediction_3,median_3,holds,0.0002
+LIEP-SLOW,wdrift_1e-3 static_sq loss a0.1,prediction_3,median_3,holds,-0.0024
+LIEP-SLOW,wdrift_1e-3 static_sq loss atuned,prediction_3,median_3,holds,0.0045
+LIEP-SLOW,wdrift_1e-3 static_sq_ac loss a0.03,prediction_3,median_3,holds,-0.0002
+LIEP-SLOW,wdrift_1e-3 static_sq_ac loss a0.1,prediction_3,median_3,holds,-0.0055
+LIEP-SLOW,wdrift_1e-3 static_sq_ac loss atuned,prediction_3,median_3,holds,-0.0021
+LIEP-SLOW,wdrift_1e-3 centred loss a0.03,prediction_3,median_3,holds,0.0021
+LIEP-SLOW,wdrift_1e-3 centred loss a0.1,prediction_3,median_3,holds,0.005
+LIEP-SLOW,wdrift_1e-3 centred loss atuned,prediction_3,median_3,holds,-0.0053
+LIEP-SLOW,pink_1e-3 a0.03 lockin minus centred,prediction_4,median_3,fails,-0.0436
+LIEP-SLOW,pink_1e-3 a0.03 static_sq minus centred,prediction_4,median_3,fails,-0.023
+LIEP-SLOW,pink_1e-3 tuned arm spread,prediction_4,median_3,holds,0.0126
+LIEP-SLOW,gdrift_1e-1 centred matched loss (tuned-spend loss +0.756),prediction_5,median_3,fails,0.756
+LIEP-SLOW,fdrift_0.3 centred matched loss (tuned-spend loss +0.754),prediction_5,median_3,fails,0.728
+LIEP-SLOW,gdrift matched lockin minus centred,prediction_5,median_3,fails,0.0045
+LIEP-SLOW,wdrift_1e-2 min amp lockin 0.1 vs centred 0.03,prediction_6,median_3,fails,1
+LIEP-SLOW,wdrift_1e-3 min amp lockin 0.1 vs centred 0.03,prediction_6,median_3,fails,1
+LIEP-SLOW,gdrift_1e-1 min amp lockin tuned vs centred tuned (strict),prediction_6,median_3,fails,0
+LIEP-SLOW,pink_1e-3 min amp lockin 0.1 vs centred 0.1 (strict),prediction_6,median_3,fails,0
+LIEP-SLOW,fdrift_0.03 min amp lockin 0.1 vs centred tuned,prediction_6,median_3,holds,-1
+LIEP-SLOW,fdrift_0.3 min amp lockin tuned vs centred 0.03 (strict),prediction_6,median_3,fails,2
+LIEP-SLOW,fdrift_1 min amp lockin tuned vs centred tuned,prediction_6,median_3,holds,0
+LIEP-SLOW,fpink_0.03 min amp lockin tuned vs centred tuned,prediction_6,median_3,holds,0
+LIEP-SLOW,fpink_0.3 min amp lockin 0.03 vs centred 0.03,prediction_6,median_3,holds,0
+LIEP-SLOW,fpink_1 min amp lockin 0.03 vs centred 0.03,prediction_6,median_3,holds,0
+LIEP-SLOW,fdrift_0.03 lockin loss a0.03,prediction_8,median_3,fails,0.0202
+LIEP-SLOW,fdrift_0.03 lockin loss a0.1,prediction_8,median_3,fails,0.0149
+LIEP-SLOW,fdrift_0.03 lockin loss atuned,prediction_8,median_3,holds,0.007
+LIEP-SLOW,fdrift_0.3 lockin loss a0.03,prediction_8,median_3,fails,0.7383
+LIEP-SLOW,fdrift_0.3 lockin loss a0.1,prediction_8,median_3,fails,0.1588
+LIEP-SLOW,fdrift_0.3 lockin loss atuned,prediction_8,median_3,fails,0.023
+LIEP-SLOW,fdrift_0.3 centred loss a0.03,prediction_8,median_3,holds,0.7584
+LIEP-SLOW,fdrift_0.3 centred loss a0.1,prediction_8,median_3,holds,0.7545
+LIEP-SLOW,fdrift_0.3 static_sq_ac minus lockin a0.03,prediction_8,median_3,fails,-0.0181
+LIEP-SLOW,fdrift_0.3 static_sq_ac minus lockin a0.1,prediction_8,median_3,fails,-0.5918
+LIEP-SLOW,fdrift_0.3 static_sq_ac minus lockin atuned,prediction_8,median_3,fails,-0.733
+LIEP-SLOW,fdrift_1 lockin loss a0.1,prediction_9,median_3,fails,0.2527
+LIEP-SLOW,fdrift_1 centred loss a0.1,prediction_9,median_3,holds,0.7573
+LIEP-SLOW,fpink_0.03 lockin loss tuned,prediction_10,median_3,fails,0.677
+LIEP-SLOW,fpink_0.03 static_sq loss tuned,prediction_10,median_3,fails,0.7637
+LIEP-SLOW,fpink_0.03 static_sq_ac loss tuned,prediction_10,median_3,fails,0.7626
+LIEP-SLOW,fpink_0.03 centred loss tuned,prediction_10,median_3,fails,0.1089
+LIEP-SLOW,fpink_0.3 a0.03 lockin minus centred,prediction_10,median_3,fails,0.0054
+LIEP-SLOW,fpink_1 lockin loss tuned,prediction_10,median_3,holds,0.7613
+LIEP-SLOW,fpink_1 static_sq loss tuned,prediction_10,median_3,holds,0.7539
+LIEP-SLOW,fpink_1 static_sq_ac loss tuned,prediction_10,median_3,holds,0.7627
+LIEP-SLOW,fpink_1 centred loss tuned,prediction_10,median_3,holds,0.7514
+LIEP-SLOW,fpink_1 tuned arm spread,prediction_10,median_3,holds,0.012
+LIEP-SLOW,node_hours (at most 45),prediction_12,median_3,fails,50.3664
+LIEP-SLOW,longest run hours,prediction_12,median_3,value,10.9592
+LIEP-SLOW,"matched-time run hours, median",prediction_12,median_3,value,4.8781

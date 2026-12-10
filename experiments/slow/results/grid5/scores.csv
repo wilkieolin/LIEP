@@ -1,0 +1,12 @@
+item,arm,model,seed,metric,value
+LIEP-SLOW,lockin (at least 0.80),prediction_29,median_3,holds,0.8257
+LIEP-SLOW,centred (at most 0.20),prediction_30,median_3,holds,0.1058
+LIEP-SLOW,static_sq (at most 0.20),prediction_30,median_3,holds,0.1133
+LIEP-SLOW,static_sq_ac (0.60-0.84),prediction_31,median_3,holds,0.8185
+LIEP-SLOW,lockin minus best of centred/static_sq (at least 0.50),prediction_32,median_3,holds,0.7124
+LIEP-SLOW,"lockin: combo minus min(flicker, ramp)",prediction_extra,median_3,value,-0.0086
+LIEP-SLOW,"static_sq: combo minus min(flicker, ramp)",prediction_extra,median_3,value,0.0093
+LIEP-SLOW,"static_sq_ac: combo minus min(flicker, ramp)",prediction_extra,median_3,value,-0.0112
+LIEP-SLOW,"centred: combo minus min(flicker, ramp)",prediction_extra,median_3,value,0.0058
+LIEP-SLOW,node_hours (estimate 1.0),prediction_cost,median_3,value,1.1916
+LIEP-SLOW,longest run hours,prediction_cost,median_3,value,1.5763
