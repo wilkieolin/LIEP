@@ -1,0 +1,463 @@
+item,value,file,command
+"Fig 7c: LIEP test accuracy from scratch, percent",87.6,experiments/regen/figures/data/fig6_macros.tex,make figures
+"Fig 7a: settling rate, untrained network",0.041,experiments/regen/figures/data/fig6_macros.tex,make figures
+"Fig 7a: settling rate, trained networks",0.078,experiments/regen/figures/data/fig6_macros.tex,make figures
+"Fig 7a: settling rate, untrained",0.041,experiments/regen/figures/data/fig6_macros.tex,make figures
+"Fig 7a: settling rate, lowest draw",0.025,experiments/regen/figures/data/fig6_macros.tex,make figures
+"Fig 7a: settling rate, highest draw",0.073,experiments/regen/figures/data/fig6_macros.tex,make figures
+"Fig 7a: settling rate, trained",0.078,experiments/regen/figures/data/fig6_macros.tex,make figures
+Fig 7a: number of draws behind the settling rate,8,experiments/regen/figures/data/fig6_macros.tex,make figures
+Fig 7b: training edge over the untrained settling rate,12.1951,experiments/regen/figures/data/fig6_macros.tex,make figures
+Fig 7b: training edge over the trained settling rate,6.41026,experiments/regen/figures/data/fig6_macros.tex,make figures
+Fig 7b: last probe frequency at which the hidden layer still learns,0.5,experiments/regen/figures/data/fig6_macros.tex,make figures
+Fig 7b: first probe frequency with no hidden-layer gain,1,experiments/regen/figures/data/fig6_macros.tex,make figures
+Fig 7a: probe frequency where the cosine similarity crosses 0.9,0.17,experiments/regen/figures/data/fig6_keys.csv,make figures
+Table 4: training probe frequency over the untrained settling rate,0.487805,experiments/regen/figures/data/fig6_macros.tex,make figures
+Table 4: training probe frequency over the trained settling rate,0.25641,experiments/regen/figures/data/fig6_macros.tex,make figures
+Methods: network settling rate in units of K,0.041,experiments/regen/figures/data/fig6_macros.tex,make figures
+Methods: test accuracy of the centered-EP start network,0.8567,experiments/epinit/figures/data/fig7_keys.csv,make figures
+"Methods: test accuracy of the BP control's start, run as an EP network",0.8606,experiments/epinit/figures/data/fig7_keys.csv,make figures
+Fig 8: damage draws per severity,5,experiments/epinit/figures/data/fig7_keys.csv,make figures
+Fig 8: probe frequency of the slower-probe line,0.005,experiments/epinit/figures/data/fig7_keys.csv,make figures
+Fig 8: draws behind the slower-probe line,3,experiments/epinit/figures/data/fig7_keys.csv,make figures
+Fig 8: settling slow-down under heavy Gaussian damage (undamaged over 7x-RMS damage),3.04381,experiments/kdmg/results/summary.csv,runs: scripts/run_jobs.sh jobs/fig8_settle.txt (line 1)
+Fig 9a: lower edge of the band where LIEP tolerates the most wander (units of f_p),0.003,experiments/slow/figures/data/fig8_keys.csv,make figures
+Fig 9a: upper edge of that band,0.3,experiments/slow/figures/data/fig8_keys.csv,make figures
+Fig 9a: frequency up to which centered EP tolerates the least wander,0.59,experiments/slow/figures/data/fig8_tol.dat,make figures
+Fig 9a: frequency of centered EP's lowest tolerance below f_p,0.5,experiments/slow/figures/data/fig8_tol.dat,make figures
+Fig 9a: frequency up to which the model lines are drawn (a constant of the renderer),0.4,experiments/slow/figures/src/fig8_response.py,make figures
+"Fig 9b: accuracy square-wave EP loses under the gain ramp, in points",5.25,experiments/slow/figures/data/fig8_train.dat,make figures
+Methods: LIEP under flicker at its own tuned settings,0.2223,experiments/slow/figures/data/fig8_train.dat,make figures
+Methods: square-wave EP under flicker at LIEP's tuned settings,0.651,experiments/slow/figures/data/fig8_train.dat,make figures
+Methods: centered EP under flicker at LIEP's tuned settings,0.1007,experiments/slow/figures/data/fig8_train.dat,make figures
+Methods: centered EP's tuned nudge amplitude,0.59,experiments/slow/figures/data/fig8_keys.csv,make figures
+Methods: LIEP's tuned amplitude,0.38,experiments/slow/figures/data/fig8_keys.csv,make figures
+Methods: steps in one probe period at the drift experiments' probe frequency,136,experiments/slow/figures/data/fig8_keys.csv,make figures
+Methods: number of wander frequencies up to 1.25 f_p,14,experiments/slow/figures/data/fig8_tol.dat,make figures
+Methods: lowest wander frequency,0.001,experiments/slow/figures/data/fig8_tol.dat,make figures
+Methods: highest wander frequency shown,1.25,experiments/slow/figures/data/fig8_tol.dat,make figures
+"Main text, three-factor rule: LIEP with plain SGD, median",0.8506,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6b_1_train.txt
+"Main text, three-factor rule: LIEP with plain SGD, lowest seed",0.846,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6b_1_train.txt
+"Main text, three-factor rule: LIEP with plain SGD, highest seed",0.8516,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6b_1_train.txt
+"Main text, three-factor rule: LIEP with Adam, constant rate",0.8532,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6b_1_train.txt
+"Main text, three-factor rule: centered EP with plain SGD",0.8443,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6b_1_train.txt
+"Main text, three-factor rule: centered EP with Adam",0.85755,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6b_1_train.txt
+"Methods: selected SGD rate, LIEP",0.3,experiments/regen/results/stage2_choice.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+"Methods: selected SGD rate, centered EP",1,experiments/regen/results/stage2_choice.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+"Main text, three-factor rule: random inputs behind the three-factor identity",100,experiments/regen/results/table2.csv,runs: scripts/run_jobs.sh jobs/text_three_factor.txt
+Table 2: synapses in the 784-256-64 network,217088,,arithmetic from the network's dimensions (784-256-64) or the probe settings
+Table 2: oscillators in the network,1104,,arithmetic from the network's dimensions (784-256-64) or the probe settings
+Table 2: LIEP's measurement time over centered EP's at the Fig 7c settings,8.35,experiments/cost/results/cost.csv,make figures
+Methods: point B's steps per gradient,3340,experiments/cost/results/cost.csv,make figures
+Fig S5: matched measurement time,3340,experiments/cost/results/cost.csv,make figures
+Methods: steps in one probe period at omega_p 0.02,628,,arithmetic from the network's dimensions (784-256-64) or the probe settings
+"Table 1: tuned measurement time, LIEP",3300,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 2: tuned measurement time in units of 1/K, LIEP",1650,experiments/nt/results/rerun8/*.csv,follows from the value in the file
+"Supplementary Note B: tuned measurement time under the CMOS-ring setting, LIEP",3300,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: tuned measurement time without impairment, LIEP",608,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: tuned measurement time, Square-wave",1735,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 2: tuned measurement time in units of 1/K, Square-wave",867.5,experiments/nt/results/rerun8/*.csv,follows from the value in the file
+"Supplementary Note B: tuned measurement time under the CMOS-ring setting, Square-wave",1735,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: tuned measurement time without impairment, Square-wave",480,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: tuned measurement time, Centered",1034,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 2: tuned measurement time in units of 1/K, Centered",517,experiments/nt/results/rerun8/*.csv,follows from the value in the file
+"Supplementary Note B: tuned measurement time under the CMOS-ring setting, Centered",1034,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: tuned measurement time without impairment, Centered",430,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+Methods: held-out accuracy with homeostatic gain 0.01,0.8815,experiments/fig6c/results/tune.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+Methods: held-out accuracy with homeostatic gain 0.1,0.8826,experiments/fig6c/results/tune.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+Methods: homeostatic rescaling factor stays within 1e-3 of 1,0.000835001,experiments/fig6c/results/traj.csv,runs: scripts/run_jobs.sh jobs/fig6c.txt
+Table 3: the oscillatory network trained by BP with Adam and the cosine schedule,0.8724,experiments/fig6c/results/final.csv,make figures
+Table 5: phasor BP: held-out gap between rate 0.01 and the selected rate is below 1e-4,0.0001,experiments/optim/results/val/muon_e8_*.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+Table S4: lowest median accuracy under spin-torque-level phase noise alone,0.7458,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+Table S4: highest median accuracy under spin-torque-level phase noise alone,0.7747,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+Supplementary Note B: spread of the three estimators' medians at 12 bits,0.0124,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+Fig S5: LIEP without impairment,0.8658,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+Fig S5: centered EP without impairment,0.8526,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Supplementary Note B: LIEP's loss at c/eps about 1e-5 (c 1e-5, tuned amplitude)",0.0155,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Supplementary Note B: LIEP's loss near c/eps 1e-4, smaller of the two routes",0.0641,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Supplementary Note B: LIEP's loss near c/eps 1e-4, larger of the two routes",0.1052,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Supplementary Note B: LIEP's loss at c/eps 1e-3 to 3e-3, smaller",0.5455,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Supplementary Note B: LIEP's loss at c/eps 1e-3 to 3e-3, larger",0.676,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+Supplementary Note B: LIEP's tuned amplitude under the CMOS-ring setting,0.7524,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+Supplementary Note B: LIEP's cosine similarity under a demodulation offset (offout_1e-5),0.99822,experiments/rdr/results/summary.csv,runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+Supplementary Note B: LIEP's cosine similarity under a demodulation offset (offout_1e-4),0.880917,experiments/rdr/results/summary.csv,runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+Supplementary Note B: lowest cosine similarity under CMOS-ring-level phase noise,0.760233,experiments/gf/results/summary.csv,runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+Supplementary Note B: highest cosine similarity under CMOS-ring-level phase noise,0.778427,experiments/gf/results/summary.csv,runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5: Stuart-Landau units on Digits without spread, LIEP",0.977778,experiments/cl/results/table_sweep.csv,runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5: Stuart-Landau units on Digits without spread, centered EP",0.980556,experiments/cl/results/table_sweep.csv,runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+Supplementary Note B: lowest accuracy after calibrating each unit to sigma/20,0.963889,experiments/cl/results/table_sweep.csv,runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+Supplementary Note B: largest gap in cosine similarity between estimators at any level (bound),0.0343386,experiments/gf/results/summary.csv; experiments/rdr/results/summary.csv,runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+Supplementary Note B: largest LIEP-minus-centered gap in median accuracy at any level (bound),0.0145,experiments/nt/results/grid/acc.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, lockin (LIEP), median of the seeds",0.8658,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, lockin (LIEP), lowest seed",0.8626,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, lockin (LIEP), highest seed",0.8684,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, static_sq (square-wave EP), median of the seeds",0.8565,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, static_sq (square-wave EP), lowest seed",0.8527,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, static_sq (square-wave EP), highest seed",0.8625,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, centred (centered EP), median of the seeds",0.8526,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, centred (centered EP), lowest seed",0.8374,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cleanC, centred (centered EP), highest seed",0.8546,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, lockin (LIEP), median of the seeds",0.8467,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, lockin (LIEP), lowest seed",0.8415,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, lockin (LIEP), highest seed",0.8491,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, static_sq (square-wave EP), median of the seeds",0.8469,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, static_sq (square-wave EP), lowest seed",0.8442,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, static_sq (square-wave EP), highest seed",0.8493,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, centred (centered EP), median of the seeds",0.8417,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, centred (centered EP), lowest seed",0.8337,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: xi0.141, centred (centered EP), highest seed",0.8433,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, lockin (LIEP), median of the seeds",0.8635,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, lockin (LIEP), lowest seed",0.8549,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, lockin (LIEP), highest seed",0.8664,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, static_sq (square-wave EP), median of the seeds",0.8534,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, static_sq (square-wave EP), lowest seed",0.842,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, static_sq (square-wave EP), highest seed",0.855,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, centred (centered EP), median of the seeds",0.8504,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, centred (centered EP), lowest seed",0.8442,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: white1e-2, centred (centered EP), highest seed",0.8521,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, lockin (LIEP), median of the seeds",0.849,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, lockin (LIEP), lowest seed",0.8466,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, lockin (LIEP), highest seed",0.8547,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, static_sq (square-wave EP), median of the seeds",0.8516,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, static_sq (square-wave EP), lowest seed",0.8334,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, static_sq (square-wave EP), highest seed",0.8522,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, centred (centered EP), median of the seeds",0.8449,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, centred (centered EP), lowest seed",0.8076,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: det0.3, centred (centered EP), highest seed",0.8464,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, lockin (LIEP), median of the seeds",0.8476,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, lockin (LIEP), lowest seed",0.8438,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, lockin (LIEP), highest seed",0.8515,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, static_sq (square-wave EP), median of the seeds",0.8609,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, static_sq (square-wave EP), lowest seed",0.855,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, static_sq (square-wave EP), highest seed",0.8633,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, centred (centered EP), median of the seeds",0.8483,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, centred (centered EP), lowest seed",0.8474,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: cmosT, centred (centered EP), highest seed",0.8503,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, lockin (LIEP), median of the seeds",0.8446,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, lockin (LIEP), lowest seed",0.8425,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, lockin (LIEP), highest seed",0.8457,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, static_sq (square-wave EP), median of the seeds",0.841,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, static_sq (square-wave EP), lowest seed",0.8373,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, static_sq (square-wave EP), highest seed",0.8443,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, centred (centered EP), median of the seeds",0.8431,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, centred (centered EP), lowest seed",0.8384,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 1: vo2T, centred (centered EP), highest seed",0.8476,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 2: steps per gradient at the tuned settings, lockin (LIEP)",3300,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 2: steps per gradient at the tuned settings, static_sq (square-wave EP)",1735,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 2: steps per gradient at the tuned settings, centred (centered EP)",1034,experiments/nt/results/rerun8/*.csv,runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table 3: arm lockin, model B, opt adam, lr 0.001, t_free 200, epoch 8; number of seeds",6,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+"Table 3: arm lockin, model B, opt adam, lr 0.001, t_free 200, epoch 8; median of the seeds",0.8532,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+"Table 3: arm lockin, model B, opt adam, lr 0.001, t_free 200, epoch 8; lowest seed",0.8462,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+"Table 3: arm lockin, model B, opt adam, lr 0.001, t_free 200, epoch 8; highest seed",0.8618,experiments/regen/results/train_summary.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: arm lockin_adam; number of seeds,3,experiments/epopt/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: arm lockin_adam; median of the seeds,0.868,experiments/epopt/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: arm lockin_adam; lowest seed,0.866,experiments/epopt/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: arm lockin_adam; highest seed,0.8703,experiments/epopt/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: arm lockin_adam; gain over the row above (difference of the printed medians),0.015,experiments/epopt/results/final.csv,make figures
+Table 3: panel L1; number of seeds,6,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: panel L1; median of the seeds,0.8745,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: panel L1; lowest seed,0.8734,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: panel L1; highest seed,0.8753,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: panel L1; gain over the row above (difference of the printed medians),0.007,experiments/fig6c/results/final.csv,make figures
+Table 3: panel L2; number of seeds,6,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: panel L2; median of the seeds,0.8758,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: panel L2; lowest seed,0.8745,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: panel L2; highest seed,0.8772,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c_appendix.txt
+Table 3: panel L2; gain over the row above (difference of the printed medians),0.001,experiments/fig6c/results/final.csv,make figures
+"Table 4: demodulation window T in steps, for n_cyc 4, omega_p 0.02, dt 0.5",2512,,arithmetic: n_cyc x round(2 pi / (omega_p dt))
+"Table 4: demodulation window T in steps, for n_cyc 2, omega_p 0.0924, dt 0.5",272,,arithmetic: n_cyc x round(2 pi / (omega_p dt))
+"Table 4: demodulation window T in steps, for n_cyc 4, omega_p 0.05, dt 0.1",5028,,arithmetic: n_cyc x round(2 pi / (omega_p dt))
+"Table 5: panel L2; held-out accuracy at the selected learning rate (arm lockin_adam_k0.1_amp0.1, lr 0.003, metric acc)",0.8826,experiments/fig6c/results/tune.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+"Table 5: panel L2; test accuracy, median of the seeds",0.8758,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel L2; test accuracy, lowest seed",0.8745,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel L2; test accuracy, highest seed",0.8772,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel L4; held-out accuracy at the selected learning rate (arm centred_adam_k0.1, lr 0.003, metric acc)",0.8827,experiments/fig6c/results/tune.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+"Table 5: panel L4; test accuracy, median of the seeds",0.87615,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel L4; test accuracy, lowest seed",0.875,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel L4; test accuracy, highest seed",0.8776,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+Table 5: panel B3; selected learning rate,0.3,experiments/fig6c/results/final.csv,make figures
+"Table 5: panel B3; held-out accuracy at the selected learning rate (arm muon, epochs 8, metric val_acc)",0.8955,experiments/optim/results/tune_choice.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+"Table 5: panel B3; test accuracy, median of the seeds",0.88945,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel B3; test accuracy, lowest seed",0.8887,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel B3; test accuracy, highest seed",0.8906,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+Table 5: panel R2; selected learning rate,0.01,experiments/fig6c/results/final.csv,make figures
+"Table 5: panel R2; held-out accuracy at the selected learning rate (arm relu_muon, lr 0.01, metric acc)",0.8907,experiments/fig6c/results/tune.csv,runs: scripts/run_jobs.sh jobs/tuning.txt
+"Table 5: panel R2; test accuracy, median of the seeds",0.89285,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel R2; test accuracy, lowest seed",0.888,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table 5: panel R2; test accuracy, highest seed",0.8974,experiments/fig6c/results/final.csv,make figures; runs: scripts/run_jobs.sh jobs/fig6c.txt
+"Table S4: cleanC, lockin (LIEP), median of the seeds",0.8658,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cleanC, lockin (LIEP), lowest seed",0.8626,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cleanC, lockin (LIEP), highest seed",0.8684,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cleanC, static_sq (square-wave EP), median of the seeds",0.8565,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cleanC, static_sq (square-wave EP), lowest seed",0.8527,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cleanC, static_sq (square-wave EP), highest seed",0.8625,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cleanC, centred (centered EP), median of the seeds",0.8526,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cleanC, centred (centered EP), lowest seed",0.8374,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cleanC, centred (centered EP), highest seed",0.8546,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, lockin (LIEP), median of the seeds",0.8627,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, lockin (LIEP), lowest seed",0.8592,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, lockin (LIEP), highest seed",0.8632,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, static_sq (square-wave EP), median of the seeds",0.8474,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, static_sq (square-wave EP), lowest seed",0.843,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, static_sq (square-wave EP), highest seed",0.8548,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, centred (centered EP), median of the seeds",0.8546,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, centred (centered EP), lowest seed",0.8532,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.045, centred (centered EP), highest seed",0.855,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, lockin (LIEP), median of the seeds",0.8467,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, lockin (LIEP), lowest seed",0.8415,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, lockin (LIEP), highest seed",0.8491,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, static_sq (square-wave EP), median of the seeds",0.8469,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, static_sq (square-wave EP), lowest seed",0.8442,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, static_sq (square-wave EP), highest seed",0.8493,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, centred (centered EP), median of the seeds",0.8417,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, centred (centered EP), lowest seed",0.8337,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: xi0.141, centred (centered EP), highest seed",0.8433,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, lockin (LIEP), median of the seeds",0.8635,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, lockin (LIEP), lowest seed",0.8549,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, lockin (LIEP), highest seed",0.8664,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, static_sq (square-wave EP), median of the seeds",0.8534,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, static_sq (square-wave EP), lowest seed",0.842,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, static_sq (square-wave EP), highest seed",0.855,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, centred (centered EP), median of the seeds",0.8504,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, centred (centered EP), lowest seed",0.8442,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: white1e-2, centred (centered EP), highest seed",0.8521,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, lockin (LIEP), median of the seeds",0.849,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, lockin (LIEP), lowest seed",0.8466,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, lockin (LIEP), highest seed",0.8547,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, static_sq (square-wave EP), median of the seeds",0.8516,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, static_sq (square-wave EP), lowest seed",0.8334,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, static_sq (square-wave EP), highest seed",0.8522,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, centred (centered EP), median of the seeds",0.8449,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, centred (centered EP), lowest seed",0.8076,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: det0.3, centred (centered EP), highest seed",0.8464,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, lockin (LIEP), median of the seeds",0.8671,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, lockin (LIEP), lowest seed",0.8656,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, lockin (LIEP), highest seed",0.8675,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, static_sq (square-wave EP), median of the seeds",0.8592,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, static_sq (square-wave EP), lowest seed",0.859,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, static_sq (square-wave EP), highest seed",0.8641,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, centred (centered EP), median of the seeds",0.856,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, centred (centered EP), lowest seed",0.8525,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: gain0.1, centred (centered EP), highest seed",0.8587,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, lockin (LIEP), median of the seeds",0.8476,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, lockin (LIEP), lowest seed",0.8438,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, lockin (LIEP), highest seed",0.8515,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, static_sq (square-wave EP), median of the seeds",0.8609,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, static_sq (square-wave EP), lowest seed",0.855,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, static_sq (square-wave EP), highest seed",0.8633,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, centred (centered EP), median of the seeds",0.8483,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, centred (centered EP), lowest seed",0.8474,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: cmosT, centred (centered EP), highest seed",0.8503,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, lockin (LIEP), median of the seeds",0.8446,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, lockin (LIEP), lowest seed",0.8425,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, lockin (LIEP), highest seed",0.8457,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, static_sq (square-wave EP), median of the seeds",0.841,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, static_sq (square-wave EP), lowest seed",0.8373,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, static_sq (square-wave EP), highest seed",0.8443,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, centred (centered EP), median of the seeds",0.8431,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, centred (centered EP), lowest seed",0.8384,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: vo2T, centred (centered EP), highest seed",0.8476,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, lockin (LIEP), median of the seeds",0.1008,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, lockin (LIEP), lowest seed",0.0953,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, lockin (LIEP), highest seed",0.1013,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, static_sq (square-wave EP), median of the seeds",0.1391,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, static_sq (square-wave EP), lowest seed",0.1289,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, static_sq (square-wave EP), highest seed",0.1457,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, centred (centered EP), median of the seeds",0.0998,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, centred (centered EP), lowest seed",0.0988,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: stnoT, centred (centered EP), highest seed",0.1013,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, lockin (LIEP), median of the seeds",0.7606,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, lockin (LIEP), lowest seed",0.751,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, lockin (LIEP), highest seed",0.7624,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, static_sq (square-wave EP), median of the seeds",0.8615,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, static_sq (square-wave EP), lowest seed",0.861,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, static_sq (square-wave EP), highest seed",0.8639,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, centred (centered EP), median of the seeds",0.8585,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, centred (centered EP), lowest seed",0.8374,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: offout1e-4, centred (centered EP), highest seed",0.8604,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, lockin (LIEP), median of the seeds",0.631,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, lockin (LIEP), lowest seed",0.1218,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, lockin (LIEP), highest seed",0.7084,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, static_sq (square-wave EP), median of the seeds",0.8501,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, static_sq (square-wave EP), lowest seed",0.8477,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, static_sq (square-wave EP), highest seed",0.8521,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, centred (centered EP), median of the seeds",0.8513,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, centred (centered EP), lowest seed",0.8272,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: adc8, centred (centered EP), highest seed",0.8527,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: tuned measurement time (steps per gradient), lockin (LIEP)",3300,experiments/nt/results/rerun8/*.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: tuned measurement time (steps per gradient), static_sq (square-wave EP)",1735,experiments/nt/results/rerun8/*.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Table S4: tuned measurement time (steps per gradient), centred (centered EP)",1034,experiments/nt/results/rerun8/*.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5a: xi_0.045, lockin (LIEP), plotted value",0.778427,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.141, lockin (LIEP), plotted value",0.352873,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.447, lockin (LIEP), plotted value",0.0905973,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.775, lockin (LIEP), plotted value",0.0349926,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_1.414, lockin (LIEP), plotted value",0.00959144,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.045, static_sq (square-wave EP), plotted value",0.777107,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.141, static_sq (square-wave EP), plotted value",0.344373,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.447, static_sq (square-wave EP), plotted value",0.067591,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.775, static_sq (square-wave EP), plotted value",0.0246537,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_1.414, static_sq (square-wave EP), plotted value",0.000808472,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.045, centred (centered EP), plotted value",0.760233,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.141, centred (centered EP), plotted value",0.319454,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.447, centred (centered EP), plotted value",0.0931119,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_0.775, centred (centered EP), plotted value",0.0273027,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5a: xi_1.414, centred (centered EP), plotted value",0.0158263,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5b: xi0.045, lockin (LIEP), plotted value",0.8627,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.045, lockin (LIEP), bar up",0,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.045, lockin (LIEP), bar down",0.004,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, lockin (LIEP), plotted value",0.8467,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, lockin (LIEP), bar up",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, lockin (LIEP), bar down",0.005,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, lockin (LIEP), plotted value",0.7559,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, lockin (LIEP), bar up",0.022,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, lockin (LIEP), bar down",0.006,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.045, static_sq (square-wave EP), plotted value",0.8474,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.045, static_sq (square-wave EP), bar up",0.008,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.045, static_sq (square-wave EP), bar down",0.004,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, static_sq (square-wave EP), plotted value",0.8469,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, static_sq (square-wave EP), bar up",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, static_sq (square-wave EP), bar down",0.003,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, static_sq (square-wave EP), plotted value",0.7747,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, static_sq (square-wave EP), bar up",0.014,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, static_sq (square-wave EP), bar down",0.03,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.045, centred (centered EP), plotted value",0.8546,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.045, centred (centered EP), bar up",0,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.045, centred (centered EP), bar down",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, centred (centered EP), plotted value",0.8417,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, centred (centered EP), bar up",0.001,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.141, centred (centered EP), bar down",0.008,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, centred (centered EP), plotted value",0.7458,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, centred (centered EP), bar up",0.021,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5b: xi0.632, centred (centered EP), bar down",0.029,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5c: white_1e-4, lockin (LIEP), plotted value",0.999745,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_3e-4, lockin (LIEP), plotted value",0.9995,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_1e-3, lockin (LIEP), plotted value",0.99686,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_3e-3, lockin (LIEP), plotted value",0.97503,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_1e-2, lockin (LIEP), plotted value",0.797977,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_1e-4, static_sq (square-wave EP), plotted value",0.999845,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_3e-4, static_sq (square-wave EP), plotted value",0.999579,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_1e-3, static_sq (square-wave EP), plotted value",0.996792,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_3e-3, static_sq (square-wave EP), plotted value",0.974923,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_1e-2, static_sq (square-wave EP), plotted value",0.805412,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_1e-4, centred (centered EP), plotted value",0.999837,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_3e-4, centred (centered EP), plotted value",0.999658,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_1e-3, centred (centered EP), plotted value",0.997428,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_3e-3, centred (centered EP), plotted value",0.97893,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5c: white_1e-2, centred (centered EP), plotted value",0.832315,experiments/rdr/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5d: white1e-3, lockin (LIEP), plotted value",0.8646,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-3, lockin (LIEP), bar up",0.006,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-3, lockin (LIEP), bar down",0.004,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, lockin (LIEP), plotted value",0.8635,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, lockin (LIEP), bar up",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, lockin (LIEP), bar down",0.009,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-3, static_sq (square-wave EP), plotted value",0.8614,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-3, static_sq (square-wave EP), bar up",0.001,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-3, static_sq (square-wave EP), bar down",0.009,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, static_sq (square-wave EP), plotted value",0.8534,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, static_sq (square-wave EP), bar up",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, static_sq (square-wave EP), bar down",0.011,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-3, centred (centered EP), plotted value",0.8554,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-3, centred (centered EP), bar up",0.001,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-3, centred (centered EP), bar down",0,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, centred (centered EP), plotted value",0.8504,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, centred (centered EP), bar up",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5d: white1e-2, centred (centered EP), bar down",0.006,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5e: sig_0.1_untrimmed, lockin (LIEP), plotted value",0.863103,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_0.3_untrimmed, lockin (LIEP), plotted value",0.655372,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_1_untrimmed, lockin (LIEP), plotted value",0.289807,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_3_untrimmed, lockin (LIEP), plotted value",0.0317127,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_0.1_untrimmed, static_sq (square-wave EP), plotted value",0.851612,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_0.3_untrimmed, static_sq (square-wave EP), plotted value",0.655017,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_1_untrimmed, static_sq (square-wave EP), plotted value",0.28935,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_3_untrimmed, static_sq (square-wave EP), plotted value",0.0316719,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_0.1_untrimmed, centred (centered EP), plotted value",0.849717,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_0.3_untrimmed, centred (centered EP), plotted value",0.655013,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_1_untrimmed, centred (centered EP), plotted value",0.28934,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5e: sig_3_untrimmed, centred (centered EP), plotted value",0.0316721,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5f: sigma/K0 0.005, lockin (LIEP), plotted value",0.969444,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.005, lockin (LIEP), bar up",0.006,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.005, lockin (LIEP), bar down",0.002,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.02, lockin (LIEP), plotted value",0.975,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.02, lockin (LIEP), bar up",0.006,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.02, lockin (LIEP), bar down",0.011,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.05, lockin (LIEP), plotted value",0.969444,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.05, lockin (LIEP), bar up",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.05, lockin (LIEP), bar down",0,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.1, lockin (LIEP), plotted value",0.972222,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.1, lockin (LIEP), bar up",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.1, lockin (LIEP), bar down",0.005,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.3, lockin (LIEP), plotted value",0.963889,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.3, lockin (LIEP), bar up",0.005,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.3, lockin (LIEP), bar down",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 1, lockin (LIEP), plotted value",0.872222,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 1, lockin (LIEP), bar up",0,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 1, lockin (LIEP), bar down",0.05,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 2, lockin (LIEP), plotted value",0.605556,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 2, lockin (LIEP), bar up",0.105,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 2, lockin (LIEP), bar down",0.031,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 3, lockin (LIEP), plotted value",0.358333,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 3, lockin (LIEP), bar up",0.128,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 3, lockin (LIEP), bar down",0.005,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.005, centred (centered EP), plotted value",0.966667,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.005, centred (centered EP), bar up",0.008,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.005, centred (centered EP), bar down",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.02, centred (centered EP), plotted value",0.975,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.02, centred (centered EP), bar up",0.006,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.02, centred (centered EP), bar down",0.008,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.05, centred (centered EP), plotted value",0.961111,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.05, centred (centered EP), bar up",0.017,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.05, centred (centered EP), bar down",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.1, centred (centered EP), plotted value",0.977778,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.1, centred (centered EP), bar up",0.005,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.1, centred (centered EP), bar down",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.3, centred (centered EP), plotted value",0.969444,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.3, centred (centered EP), bar up",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 0.3, centred (centered EP), bar down",0,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 1, centred (centered EP), plotted value",0.816667,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 1, centred (centered EP), bar up",0.066,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 1, centred (centered EP), bar down",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 2, centred (centered EP), plotted value",0.494444,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 2, centred (centered EP), bar up",0.159,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 2, centred (centered EP), bar down",0.041,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 3, centred (centered EP), plotted value",0.3,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 3, centred (centered EP), bar up",0.069,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5f: sigma/K0 3, centred (centered EP), bar down",0.003,experiments/cl/results/table_sweep.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5f_stuart_landau.txt; then python3 experiments/cl/aggregate.py
+"Fig S5g: gain_0.01, lockin (LIEP), plotted value",0.997552,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5g: gain_0.035, lockin (LIEP), plotted value",0.97757,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5g: gain_0.1, lockin (LIEP), plotted value",0.897276,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5g: gain_0.01, static_sq (square-wave EP), plotted value",0.997919,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5g: gain_0.035, static_sq (square-wave EP), plotted value",0.977882,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5g: gain_0.1, static_sq (square-wave EP), plotted value",0.899445,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5g: gain_0.01, centred (centered EP), plotted value",0.997465,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5g: gain_0.035, centred (centered EP), plotted value",0.97706,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5g: gain_0.1, centred (centered EP), plotted value",0.886683,experiments/gf/results/summary.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/figS5_2_fidelity.txt
+"Fig S5h: gain0.01, lockin (LIEP), plotted value",0.8672,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.01, lockin (LIEP), bar up",0.001,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.01, lockin (LIEP), bar down",0.003,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, lockin (LIEP), plotted value",0.8624,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, lockin (LIEP), bar up",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, lockin (LIEP), bar down",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, lockin (LIEP), plotted value",0.8671,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, lockin (LIEP), bar up",0.001,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, lockin (LIEP), bar down",0.001,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.01, static_sq (square-wave EP), plotted value",0.8641,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.01, static_sq (square-wave EP), bar up",0.003,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.01, static_sq (square-wave EP), bar down",0.016,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, static_sq (square-wave EP), plotted value",0.8619,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, static_sq (square-wave EP), bar up",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, static_sq (square-wave EP), bar down",0.007,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, static_sq (square-wave EP), plotted value",0.8592,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, static_sq (square-wave EP), bar up",0.005,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, static_sq (square-wave EP), bar down",0,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.01, centred (centered EP), plotted value",0.856,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.01, centred (centered EP), bar up",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.01, centred (centered EP), bar down",0.005,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, centred (centered EP), plotted value",0.8479,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, centred (centered EP), bar up",0.013,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.035, centred (centered EP), bar down",0.002,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, centred (centered EP), plotted value",0.856,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, centred (centered EP), bar up",0.003,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+"Fig S5h: gain0.1, centred (centered EP), bar down",0.003,experiments/nt/results/grid/acc.csv,python3 scripts/tables.py; runs: scripts/run_jobs.sh jobs/table_impairments.txt; score: python3 experiments/nt/grid_score.py
+Fig 7: the figure (PDF) and its data tables,,experiments/regen/figures/fig6_basin.pdf,make figures
+Fig 8: the figure (PDF) and its data tables,,experiments/epinit/figures/fig7_recovery.pdf,make figures
+Fig 9: the figure (PDF) and its data tables,,experiments/slow/figures/fig8_response.pdf,make figures

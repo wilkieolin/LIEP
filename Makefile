@@ -3,10 +3,13 @@ IMAGE ?= liep
 # run as the calling user, so files written into the checkout stay theirs
 DOCKER_RUN = docker run --rm --user $$(id -u):$$(id -g) -e HOME=/tmp -v $(CURDIR):/opt/liep -w /opt/liep
 
-.PHONY: figures smoke image sif docker-figures docker-smoke lean
+.PHONY: figures tables smoke image sif docker-figures docker-smoke lean
 
 figures:            ## tier 1: summaries -> figure data -> Figs 7-9 and the tables (CPU, minutes), compared with the shipped versions
 	scripts/figures.sh
+
+tables:             ## print Table 1, Supplementary Table S4 and the Fig S5 values from the shipped results
+	python3 scripts/tables.py
 
 smoke:              ## tier 2: one cheap run per figure family (fig6a grid; one Fig 7 cell on GPU; the LR controls on CPU)
 	scripts/run_jobs.sh jobs/fig6a.txt

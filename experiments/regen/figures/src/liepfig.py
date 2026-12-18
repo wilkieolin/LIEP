@@ -71,7 +71,7 @@ FONT = "Liberation Sans, Arial, Helvetica, sans-serif"
 # Okabe-Ito (Okabe & Ito 2008), adopted 2026-12-06 for colour-vision deficiency (reviewer 2): the old purple
 # LIEP and blue centred EP were only dE ~11 apart under deuteranopia. Roles: HEBB = LIEP, HOLO = centred EP,
 # ANTIHOLO = square-wave EP, BP = backprop, BAD = damaged/failure.
-# Identical to the \definecolor block at sn-article.tex:64-70, so a figure and
+# Identical to the color definitions of the manuscript, so a figure and
 # the §2 TikZ diagrams cannot drift apart.
 HOLO = "rgb(0,114,178)"        # the estimator working
 ANTIHOLO = "rgb(213,94,0)"     # boundaries, accumulated update

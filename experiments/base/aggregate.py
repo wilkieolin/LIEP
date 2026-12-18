@@ -5,6 +5,7 @@ Per (arm, model, epoch, epochs-of-run): median, min, max and n over seeds of tes
 (size × activation) uses the tuning grid with the higher best validation accuracy (grid 1 or grid 2; README), and the
 chosen grid and its rate/β are recorded. Usage: python3 experiments/base/aggregate.py"""
 import csv, glob, os, re, statistics as st
+_glob = glob.glob; glob.glob = lambda pattern: sorted(_glob(pattern))   # row order must not depend on the file system
 from collections import defaultdict
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
 rows = []

@@ -9,3 +9,7 @@ experiments/**/provenance.toml
 .reference/
 !experiments/regen/results/recovery/pretrain.jls
 !experiments/regen/results/ckpt/lockin_B_lr3e-3_s42_e8.jls
+!experiments/epinit/init/centred_B_lr1e-3_s123_e8.jls
+!experiments/slow/jlse/runs/grid/train/slow_tuned_clean_lockin_atuned_s1/weights_e8.jls
+!experiments/slow/jlse/runs/grid/train/slow_tuned_clean_centred_atuned_s1/weights_e8.jls
+!experiments/common/trained/paper_centred_e2_s1.jls
